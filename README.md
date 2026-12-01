@@ -62,7 +62,7 @@
 | **Cabos jumper** | Realizam as conexões elétricas entre o ESP32, o sensor e os demais componentes. |
 | **Bateria** | Alimenta o circuito. |
 | **Lixeira** | Estrutura física onde são instalados o sensor e os componentes necessários para o funcionamento do sistema. |
-| **LCD Keypad Shield I2C** | Funciona como display do projeto, exibindo o percentual de ocupação do lixo. |
+| **Display LCD I2C 16x2** | Funciona como display do projeto, exibindo o percentual de ocupação do lixo e outras informações importantes. |
 
 ---
 
